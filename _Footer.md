@@ -1,1 +1,1 @@
-これを全て実装するにはあと何年かかることやら…　途中で飽きるか、別のことに脱線するか、Tonyu3が出てくるか。 
+Tonyu System commit schedule
